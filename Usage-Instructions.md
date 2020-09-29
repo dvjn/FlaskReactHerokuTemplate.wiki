@@ -4,7 +4,7 @@ Create a new repository using this template using Github's **`Use This Template`
 
 ## Developing the Project
 
-Pre-requisites: [`Git`](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git "Download Git"), [`Python`](https://www.python.org/downloads/ "Download Python"), [`NodeJS`](https://nodejs.org/en/download/ "Download NodeJS")
+Pre-requisites: [`Git`](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git "Download Git"), [`Python 3.8`](https://www.python.org/downloads/ "Download Python"), [`NodeJS v12`](https://nodejs.org/en/download/ "Download NodeJS")
 
 1. Clone the newly created repository to your machine
 
